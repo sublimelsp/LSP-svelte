@@ -4,6 +4,6 @@
   "dependencies": {
     "svelte-language-server": "0.18.8",
     "typescript": "6.0.3",
-    "typescript-svelte-plugin": "0.3.53"
+    "typescript-svelte-plugin": "0.3.54"
   }
 }

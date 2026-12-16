@@ -5,6 +5,6 @@
     "svelte": "5.61.0",
     "svelte-language-server": "0.19.0",
     "typescript": "6.0.3",
-    "typescript-svelte-plugin": "0.3.54"
+    "typescript-svelte-plugin": "0.3.55"
   }
 }

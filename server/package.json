@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "dependencies": {
     "svelte": "5.61.0",
-    "svelte-language-server": "0.19.0",
+    "svelte-language-server": "0.19.2",
     "typescript": "6.0.3",
     "typescript-svelte-plugin": "0.3.55"
   }
